@@ -14,7 +14,7 @@ This is the free edition. Videos end with a 1-second "Dibuat dengan storymotion"
 | Scene types | illustration, checklist, quote | + talking cartoon character, product shot with price tag, counting number |
 | Themes | Komik, Ceria | + Kertas, Alam, Malam, Tekno |
 | Music | Ceria | + Lo-fi, Semangat, Dramatis |
-| Narration | your own recording | + automatic voice-over (Gemini TTS, free Edge TTS) |
+| Narration | your own recording | + automatic voice-over (Gemini TTS, ElevenLabs, free Edge TTS) |
 | Browser app (works with any AI, no install) | | ✓ |
 | End card | "Dibuat dengan storymotion" | none |
 
