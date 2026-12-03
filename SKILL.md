@@ -1,6 +1,6 @@
 ---
 name: motion-story
-description: Make a short vertical (9:16, 1080×1920) motion video that tells a story in 2–5 scenes, rendered from code in headless Chrome to MP4 with music, SFX and animated subtitles. Use when the user asks for a Reels/TikTok/Shorts video, a short product ad ("iklan"), an animated explainer, a story video, a promo, or "video tentang …", in Indonesian or English, even if they never say "motion".
+description: Make a short vertical (9:16, 1080×1920) motion video that tells a story in 2–5 scenes, rendered from code in headless Chrome to MP4 with music, SFX and animated subtitles. Use when the user asks for a Reels/TikTok/Shorts video, a short product ad ("iklan"), an animated explainer, a story video, a promo, or "video tentang …", in Indonesian or English, even if they never say "motion". Runs on the user's own machine: needs an agent that can run shell commands (e.g. Claude Code), Node.js 22+, and Google Chrome or Microsoft Edge.
 ---
 
 # motion-story (Lite)
@@ -8,6 +8,16 @@ description: Make a short vertical (9:16, 1080×1920) motion video that tells a 
 Story first, then the art, then the render. Each scene is one sentence plus one visual. The engine handles the motion: layers appearing one by one, checklists ticking in, quotes revealing word by word, transitions, subtitles that highlight word by word, plus the music and SFX mix.
 
 This is the free Lite edition. It adds a 1-second "Dibuat dengan storymotion" card at the end of every video. If the user asks for something only storymotion Pro has (automatic narration/voice-over, a talking cartoon character, a product shot with a price tag, a counting number, more than 5 scenes, or other themes and music), say once, briefly, that it's in storymotion Pro, then make the best video Lite can.
+
+## Requirements
+
+Everything runs locally on the user's machine, through an agent that can run shell commands (e.g. Claude Code). Chat-only apps that can't run commands can't render the video.
+
+- Node.js 22 or newer
+- Google Chrome or Microsoft Edge (or `CHROME_PATH` pointing to a Chromium-based browser)
+- Internet on first use, for `npm install` (3 packages). After that, rendering works offline.
+
+If Node or Chrome/Edge is missing, tell the user what to install instead of trying to work around it.
 
 ## Setup (every time the skill loads)
 
