@@ -41,7 +41,7 @@ const payload = {
   assets: Object.fromEntries(proj.script.scenes.map((s, i) => [i, ART_KINDS.includes(s.kind) && s.art && !isInlineSvg(s.art) ? "/p/" + s.art : null]).filter(([, u]) => u)),
 };
 
-const TYPES = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".woff2": "font/woff2", ".woff": "font/woff", ".mp3": "audio/mpeg", ".wav": "audio/wav", ".m4a": "audio/mp4" };
+const TYPES = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".webp": "image/webp", ".woff2": "font/woff2", ".woff": "font/woff", ".mp3": "audio/mpeg", ".wav": "audio/wav", ".m4a": "audio/mp4", ".aac": "audio/aac", ".ogg": "audio/ogg", ".opus": "audio/ogg", ".flac": "audio/flac" };
 const inside = (base, rel) => {
   const f = path.resolve(base, "." + path.sep + decodeURIComponent(rel));
   return f.startsWith(base + path.sep) ? f : null;
