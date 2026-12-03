@@ -1,0 +1,17 @@
+{
+  "idea": "Remote AC mati terus gara-gara baterai sekali pakai; solusinya baterai AAA rechargeable Type C.",
+  "format": "iklan",
+  "product": "product.json",
+  "script": {
+    "cover": "Remote AC Mati Lagi?",
+    "hook": "Siapa yang begini terus?",
+    "scenes": [
+      { "kind": "ilustrasi", "art": "svg/2-standby.svg", "title": "Remote ngambek", "say": "AC-nya standby, tapi remotenya nggak mau nyala." },
+      { "kind": "ilustrasi", "art": "svg/3-boros.svg", "title": "Beli lagi, lagi", "say": "Baterai sekali pakai habis, beli lagi, buang lagi. Boros!" },
+      { "kind": "ilustrasi", "art": "svg/4-solusi.svg", "title": "Isi ulang aja", "say": "Ganti ke baterai AAA rechargeable, tinggal charge pakai kabel Type C." },
+      { "kind": "poin", "title": "Kenapa pindah?", "items": ["Bisa diisi ulang", "Charge lewat Type C", "Remote selalu siap"], "say": "Bisa diisi ulang, charge lewat Type C, remote selalu siap." },
+      { "kind": "kutipan", "title": "Akhirnya tobat", "quote": "Remote selalu siap, dompet juga aman.", "label": "pemilik AC yang sudah tobat", "say": "Sekarang remote selalu siap, dompet juga aman." }
+    ]
+  },
+  "settings": { "theme": "komik", "tts": "none", "music": "ceria", "sfx": true, "handle": "" }
+}

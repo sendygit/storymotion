@@ -1,0 +1,14 @@
+{
+  "name": "motion-story",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node scripts/render.mjs",
+    "check": "node scripts/render.mjs --check"
+  },
+  "dependencies": {
+    "@fontsource/montserrat": "^5.3.0",
+    "@fontsource/plus-jakarta-sans": "^5.3.0",
+    "mediabunny": "^1.66.5"
+  }
+}
